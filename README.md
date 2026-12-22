@@ -1,35 +1,43 @@
-# Yujin Park | 朴 有真
+<img src="assets/blueprint-header.svg" width="100%" alt="Yujin Park — XR・HCI・ロボティクス。ロボットアームの概念図を添えたポートフォリオ" />
 
-**XR・HCI・ロボティクス × ソフトウェア開発**
-
+### 朴 有真 | Yujin Park
 国立ハンバット大学でソフトウェアを学び、実世界の機器と仮想空間をつなぐインタラクション技術に取り組んでいます。
 
-## メインプロジェクト | Main Projects
+`Unity` `C#` `Python` `Java` `ROS 2` `OpenXR` `LiDAR` `Linux` `Docker`
 
-| プロジェクト | 内容 |
-|---|---|
-| [PuppyPi MR Controller](https://github.com/inrjin/PuppyPi_MR_Controller) | 四足歩行ロボットの MR 操縦・LiDAR 地図上の経路スケッチ |
-| [ArmPro MR Controller](https://github.com/inrjin/ArmPro_MR_Controller) | ロボットアームの関節・手先操作インターフェース |
-| [Eco-Warden](https://github.com/inrjin/Eco-Warden) | LiDAR による環境監視デジタルツイン・Unity 可視化 |
+---
 
-## 学習プロジェクト | Learning Projects
+## 01 — メインプロジェクト | Main Projects
 
-| プロジェクト | 学習内容 |
-|---|---|
-| [C# Schedule Manager](https://github.com/inrjin/csharp-schedule-manager) | 生成 AI を使わず C#・オブジェクト指向を学ぶため自分で実装 |
-| [C# Design Patterns](https://github.com/inrjin/DesignPatterns_Csharp) | 14種類のデザインパターンを C# で学習 |
-| [Java Pi Monitor](https://github.com/inrjin/docker-ubuntu-project) | Java・Linux・Docker、温度取得と判定処理の分離 |
+<table>
+<tr><td width="31%"><a href="https://github.com/inrjin/PuppyPi_MR_Controller"><img src="assets/puppypi.svg" width="260" alt="LiDAR 地図と経路スケッチの概念図" /></a></td><td><strong><a href="https://github.com/inrjin/PuppyPi_MR_Controller">PuppyPi MR Controller</a></strong><br/>仮想ジョイスティックによる四足歩行ロボットの操縦と、LiDAR 地図上の経路スケッチを実装。<br/><br/><code>Unity</code> <code>MR</code> <code>LiDAR</code></td></tr>
+<tr><td><a href="https://github.com/inrjin/ArmPro_MR_Controller"><img src="assets/armpro.svg" width="260" alt="ロボットアームの関節と手先操作の概念図" /></a></td><td><strong><a href="https://github.com/inrjin/ArmPro_MR_Controller">ArmPro MR Controller</a></strong><br/>ロボットアームの関節角を直接指定する方式と、手先の位置・ピッチを指示する方式を実装。<br/><br/><code>Unity</code> <code>Robotics</code></td></tr>
+<tr><td><a href="https://github.com/inrjin/Eco-Warden"><img src="assets/ecowarden.svg" width="260" alt="街路モデル上のセンサー情報と候補位置の概念図" /></a></td><td><strong><a href="https://github.com/inrjin/Eco-Warden">Eco-Warden</a></strong><br/>LiDAR の追跡結果や投棄候補を街路の3Dモデルに重ねる Unity 可視化を担当。<br/><br/>🏆 大韓商工会議所 会長賞（奨励賞）・D-SDGs 大賞（チーム受賞）<br/><code>Unity</code> <code>Digital Twin</code></td></tr>
+</table>
 
-## 技術記事・検証 | Technical Articles
+---
 
-- [Hailo-8へのCNNデプロイ・推論結果の検証](https://zenn.dev/inrjin/articles/228cef8a17b715)
-- [LIBERO-Plusでπ0 / π0.5を再現・評価](https://zenn.dev/inrjin/articles/41fffc8eb25b71)
+## 02 — 学習プロジェクト | Learning Projects
 
-## Technologies
+- **[C# Schedule Manager](https://github.com/inrjin/csharp-schedule-manager)**<br/>
+  生成 AI を使わずに C#・オブジェクト指向を学ぶため自分で実装。
+- **[C# Design Patterns](https://github.com/inrjin/DesignPatterns_Csharp)**<br/>
+  14種類のデザインパターンを C# で学習・整理。
+- **[Java Pi Monitor](https://github.com/inrjin/docker-ubuntu-project)**<br/>
+  Java・Linux・Docker、温度取得と判定処理の分離。
 
-Unity · C# · Python · Java · ROS 2 · OpenXR · LiDAR · Linux · Docker
+---
 
-## Awards
+## 03 — 技術記事・検証 | Technical Articles
+
+- [Hailo-8へのCNNデプロイ・推論結果の検証](https://zenn.dev/inrjin/articles/228cef8a17b715)<br/>
+  PyTorch / ONNX / Hailo-8 の推論結果を比較。
+- [LIBERO-Plusでπ0 / π0.5を再現・評価](https://zenn.dev/inrjin/articles/41fffc8eb25b71)<br/>
+  ロボットポリシーのベンチマーク再現・評価。
+
+## Awards | 受賞歴
 
 - 2026 大韓商工会議所 会長賞（奨励賞）
 - 2026 D-SDGs 地域イノベーション・プロジェクトコンテスト 大賞
+
+<sub>図はプロジェクトの概念を表すイラストです。</sub>

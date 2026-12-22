@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="270" viewBox="0 0 1080 270" role="img" aria-labelledby="title desc"><title id="title">Yujin Park — XR / HCI / Robotics</title><desc id="desc">Navy blueprint banner with conceptual robotic arm line drawing</desc><defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#3D6885" stroke-width="0.65" opacity=".38"/></pattern><pattern id="s" width="140" height="140" patternUnits="userSpaceOnUse"><path d="M140 0H0V140" fill="none" stroke="#5E8BA4" stroke-width="1" opacity=".23"/></pattern><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#0B1D31"/><stop offset="1" stop-color="#142E45"/></linearGradient></defs>
+<rect width="1080" height="270" rx="16" fill="url(#bg)"/><rect x="1" y="1" width="1078" height="268" rx="15" fill="none" stroke="#284A64"/>
+<rect x="640" y="12" width="427" height="246" rx="6" fill="url(#g)"/><rect x="640" y="12" width="427" height="246" rx="6" fill="url(#s)"/><path d="M620 24V246" stroke="#365971" stroke-width="1"/><path d="M32 46V26H52 M1028 26h20v20 M32 225v19h20 M1028 244h20v-19" fill="none" stroke="#6CA8BC" stroke-width="1.4"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" fill="#95BBCC" letter-spacing="2"><text x="50" y="50">ENGINEERING PORTFOLIO</text><text x="1019" y="50" text-anchor="end">SCHEMATIC / 01</text></g>
+<rect x="50" y="75" width="44" height="3" rx="1.5" fill="#F8AD79"/>
+<text x="48" y="139" fill="#F4F6F6" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="700" letter-spacing="-2.5">Yujin Park</text>
+<text x="52" y="176" fill="#96DBDA" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="21" font-weight="600" letter-spacing="2.2">XR / HCI / ROBOTICS</text>
+<path d="M52 199H565" fill="none" stroke="#365971"/>
+<text x="52" y="227" fill="#BBCAD4" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing=".6">Real-world systems · Spatial interfaces · Software development</text>
+<g transform="translate(650 43)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 184H333" stroke="#6289A0" stroke-width="1.3" stroke-dasharray="4 5"/><path d="M76 185V169H176V185 M94 169V151H158V169" fill="#13344D" stroke="#82C9D0" stroke-width="2"/>
+<path d="M111 145L146 56 170 64 139 151Z" fill="#173B53" stroke="#8BDBDC" stroke-width="2"/><path d="M164 57L264 91 256 115 154 79Z" fill="#173B53" stroke="#8BDBDC" stroke-width="2"/><path d="M263 96L310 61 321 75 273 118Z" fill="#173B53" stroke="#8BDBDC" stroke-width="2"/>
+<g fill="#102A40" stroke="#9BE0DE" stroke-width="2"><circle cx="125" cy="148" r="15"/><circle cx="160" cy="66" r="15"/><circle cx="264" cy="105" r="13"/><circle cx="317" cy="70" r="10"/></g>
+<g stroke="#638FA7" stroke-width="1"><circle cx="125" cy="148" r="6"/><circle cx="160" cy="66" r="5"/><circle cx="264" cy="105" r="5"/><path d="M115 148H135 M125 138V158 M150 66H170 M160 56V76 M255 105H273 M264 96V114"/></g>
+<path d="M324 65L337 55 350 68 342 78 M327 74L340 85 352 78" stroke="#9BE0DE" stroke-width="2.5"/>
+<path d="M162 29 A37 37 0 0 1 197 78 M109 94A56 56 0 0 0 82 148" stroke="#6799AC" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M353 70Q381 99 363 142" stroke="#F8AD79" stroke-width="1.8" stroke-dasharray="5 5"/><circle cx="363" cy="142" r="6" stroke="#F8AD79" stroke-width="1.8"/><circle cx="363" cy="142" r="2.4" fill="#F8AD79" stroke="none"/>
+<path d="M48 150H66 M57 141V159 M319 167H355 M337 149V185" stroke="#5E93AA" stroke-width="1" opacity=".8"/>
+</g><g fill="#8EADBD" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2"><text x="666" y="239">CONCEPTUAL MOTION STUDY</text><text x="1046" y="239" text-anchor="end">XR + PHYSICAL SYSTEMS</text></g></svg>
